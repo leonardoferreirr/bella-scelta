@@ -9,6 +9,10 @@ export default async function Page() {
   return (
     <>
       <section className="hero" aria-label="Bella Scelta, belleza y autocuidado">
+        <picture className="hero__media">
+          <source media="(max-width:760px)" srcSet="/banners/hero-mobile.webp" width="1080" height="1350" />
+          <img src="/banners/hero-desktop.webp" width="1920" height="1080" alt="" fetchPriority="high" decoding="async" />
+        </picture>
         <div className="container hero__in">
           <h1>La belleza<br />es una <span className="it">elección</span></h1>
           <p>Productos seleccionados para tu rutina de cuidado, con envío a toda España.</p>
